@@ -1,72 +1,41 @@
 # Hi, I'm Isaias! 👋
 
-**Software Engineer | Machine Learning Engineer | Quantitative Developer**
+**Forward-deployed engineering · AI systems · Developer tooling**
 
-I'm a Computer Science student at the **University of Colorado Boulder**, with minors in **Applied Mathematics** and **Business**. I enjoy building reliable software at the intersection of **AI systems, distributed infrastructure, and quantitative computing**.
-
-## 🛠️ What I'm working on
-
-### Software Engineering Intern @ Apple
-
-I currently work with the **Apple TV / Services Engineering** organization, contributing to large-scale production software and exploring how AI-assisted engineering can make complex systems easier to understand, modify, and maintain.
-
-My work involves software architecture, developer tooling, testing, and reliability across a large multi-platform codebase.
-
-### Co-Founder & Lead Engineer @ CulinaryOS
-
-I'm building an **operational intelligence platform for restaurants** that transforms fragmented operational data into real-time insights and better service decisions.
-
-My work spans backend infrastructure, forecasting, data integrations, production reliability, and AI-driven decision support. As a co-founder, I also help guide the product’s technical direction and translate feedback from restaurant operators into dependable software.
-
-## 🚀 Previous work
-
-- At **Kroenke Sports & Entertainment**, analyzed **190K+ cloud infrastructure records** and transformed security reports into structured remediation workflows using Python, PySpark, Databricks, and Azure.
-- At **Polylabs**, built LLM-powered content workflows across **1M+ generated tokens**, increasing engagement by **22%** and reducing dataset preparation time by **40%**.
-- At **CU Boulder**, developed batched PyTorch and CUDA workflows for **500K+ stochastic reinforcement-learning simulations**, reducing experiment runtime by **33%**.
-
-## 📈 Quantitative systems
-
-### WorldCupX
-
-A C++20 event-driven prediction-market research exchange supporting limit orders, cancellations, deterministic replay, and hundreds of independent markets.
-
-- Benchmarked at **1.2M+ order events per second**
-- Achieved **sub-100 µs p99 latency**
-- Built with cache-aware matching, replayable ingestion, Kafka, Redis, and Linux profiling
-
-### FlowExec++
-
-A hardware-aware reinforcement-learning environment for trade-execution research.
-
-- Increased simulation and replay throughput by **10x**
-- Reduced simulated execution slippage by **7%**
-- Built with C++, CUDA, PyTorch, PPO, Kafka, and Redis
-
-## 🤝 I'm interested in
-
-- AI-native developer tools and intelligent software systems
-- Distributed systems, infrastructure, and production reliability
-- Quantitative research, market simulation, and low-latency engineering
-- Products that turn noisy real-world data into useful decisions
-
-## 💬 Ask me about
-
-- Building production AI and data systems
-- Using AI coding tools responsibly in large codebases
-- Fault-tolerant asynchronous infrastructure
-- Reinforcement learning and stochastic simulation
-- C++ performance optimization
-- Taking technical products from prototype to real users
-
-## ⚡ Outside of engineering
-
-I'm originally from **Caracas, Venezuela**, and I'm bilingual in English and Spanish. I enjoy combining engineering, mathematics, and entrepreneurship to build ambitious products from the ground up.
+I'm a Computer Science student at the **University of Colorado Boulder**, graduating in **May 2027** with minors in **Applied Mathematics** and **Business**. I like working where engineering meets the people who use it, whether I'm debugging a test device, building an AI proof of concept, or making a dashboard useful during a dinner rush.
 
 ## 🌐 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Isaias%20Perez-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaias-perez21/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=flat&logo=vercel&logoColor=white)](https://isaias-perez-portfolio.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=flat&logo=github&logoColor=white)](https://ip-04.github.io/isaias-perez/)
 [![Email](https://img.shields.io/badge/Email-isaiasxl21%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:isaiasxl21@gmail.com)
+
+## 🛠️ What I'm working on
+
+### Forward Deployed Engineer Intern @ Argonos (ChapsVision)
+
+I'm on the North America presales team, building enterprise search and AI demos and proofs of concept for manufacturing and life sciences. I turn customer workflows into something we can test, including whether an answer points to the right source and whether the right person can open it.
+
+### Co-Founder & Lead Engineer @ [CulinaryOS](https://culinaryos.ai/)
+
+I co-founded CulinaryOS and led engineering on a restaurant operations dashboard that brought sales, open checks, and reservations into one place. We piloted the dashboard in four Colorado restaurants. In a separate inventory simulator, I used deterministic stock calculations and tested whether an LLM could explain the results without filling in missing evidence.
+
+## 🚀 Previous work
+
+- **Apple TV / Services Engineering, Software Engineering Intern (May–August 2026):** Built developer tooling to diagnose and recover failed test devices so engineers could spend less time on manual troubleshooting.
+- **Kroenke Sports & Entertainment:** Used Python, PySpark, Databricks, and Azure to turn cloud security reports into structured remediation workflows.
+- **Polylabs:** Built LLM-powered content workflows and improved dataset preparation.
+- **CU Boulder:** Built batched PyTorch and CUDA workflows for stochastic reinforcement-learning simulations.
+
+## 📈 Selected projects
+
+- **[CoverEngine ML](https://github.com/IP-04/coverengine-ml-showcase):** A public, synthetic-data forecasting showcase inspired by CulinaryOS. It compares demand forecasts over three horizons using date-based holdouts and checks how well uncertainty intervals cover actual outcomes.
+- **[FlowExec++](https://github.com/IP-04/FlowExec-):** A market simulation project that compares traditional execution strategies with reinforcement learning on synthetic price paths.
+- **WorldCupX:** A C++20 prediction-market research exchange focused on order matching, performance, and deterministic replay.
+
+## ⚡ A bit about me
+
+I'm from Caracas, Venezuela, and speak English and Spanish. I'm especially interested in making AI systems easier to test, ship, and hand off to the next engineer.
 
 ## 💻 Technical Stack
 
